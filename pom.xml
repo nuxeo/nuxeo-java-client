@@ -86,14 +86,14 @@
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <!-- dependency versions -->
-    <awaitility.version>4.4.0</awaitility.version>
+    <awaitility.version>4.4.1</awaitility.version>
     <commons-io.version>2.22.0</commons-io.version>
     <commons-lang3.version>3.22.0</commons-lang3.version>
     <guava.version>33.8.0-jre</guava.version>
     <jackson.version>2.23.1</jackson.version>
     <junit.version>4.13.2</junit.version>
     <okhttp.version>4.12.1</okhttp.version>
-    <okio.version>3.18.2</okio.version>
+    <okio.version>3.19.0</okio.version>
     <retrofit.version>3.0.0</retrofit.version>
     <!-- other properties -->
     <java.version.release>11</java.version.release>
@@ -268,7 +268,7 @@
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-enforcer-plugin</artifactId>
-          <version>3.7.0</version>
+          <version>3.8.0</version>
           <configuration>
             <rules>
               <requirePluginVersions>
@@ -360,7 +360,7 @@
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-source-plugin</artifactId>
-          <version>3.4.0</version>
+          <version>3.5.0</version>
         </plugin>
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
